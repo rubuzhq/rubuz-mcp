@@ -3,7 +3,7 @@
   "mcpServers": {
     "rubuz": {
       "type": "streamable-http",
-      "url": "https://console.rubuz.com/mcp"
+      "url": "https://cloud.rubuz.com/mcp"
     }
   }
 }
